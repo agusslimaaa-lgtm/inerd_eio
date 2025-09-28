@@ -1,0 +1,2 @@
+# inerd_eio
+portofolio 
